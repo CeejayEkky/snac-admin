@@ -1,0 +1,41 @@
+.side{
+    width: 18%;
+    min-height: 100vh;
+    border-top: none;
+    border: 1.5px solid #a9a9a9;
+    font-size: max(1vw,10px);
+}
+
+.side-opts{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 50px;
+    padding-left: 20%;
+}
+
+.side-opt{
+    display: flex;
+    align-items: center;
+    border: 1px solid #a9a9a9;
+    border-right: 0;
+    border-radius: 3px 0px 0px 3px;
+    gap: 12px;
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+.side-opt .icon{
+    font-size: 28px;
+}
+
+.side-opt.active{
+    background-color: #edf0ff;
+    border-color: dodgerblue;
+}
+
+@media (max-width:900px) {
+    .side-opt p{
+        display: none;
+    }
+}

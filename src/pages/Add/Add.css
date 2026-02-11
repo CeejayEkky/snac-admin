@@ -1,0 +1,49 @@
+.add{
+    width: 70%;
+    margin-top: 50px;
+    margin-left: max(5vw,25px);
+    font-size: 16px;
+    color: #6d6d6d;
+}
+
+.add form{
+    gap: 20px;
+}
+
+.add-load img{
+    width: 120px;
+}
+
+.add-name, .add-desc{
+    width: max(40%,280px);
+}
+
+.add-name input, .add-desc textarea{
+    padding: 10px;
+}
+
+.add-catg-price{
+    display: flex;
+    gap: 30px;
+}
+
+.add-catg-price select, .add-catg-price input{
+    max-width: 120px;
+    padding: 10px;
+}
+
+.add-btn{
+    max-width: 120px;
+    background-color: darkcyan;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.add-btn:hover{
+    background-color: rgba(0, 139, 139, 0.87);
+    color: white;
+}

@@ -1,0 +1,17 @@
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 4%;
+}
+
+.nav .logo{
+    width: max(13%, 80px)
+}
+
+.nav .profile{
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(90deg, rgb(179, 127, 127), rgb(22, 21, 21));
+    border-radius: 50%;
+}
