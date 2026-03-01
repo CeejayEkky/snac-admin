@@ -8,7 +8,7 @@ import {ToastContainer} from 'react-toastify'
 
 const App = () => {
 
-  const url = "http://localhost:5000"
+  const url = "https://snac-end.onrender.com"
 
   return (
     <div className="app">
